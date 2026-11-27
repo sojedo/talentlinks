@@ -60,3 +60,7 @@ Khan Academy and Code.org — Binary & Data (YouTube) 	youtube.com/watch?v=ewokF
 Representing Numbers and Letters with Binary (Crash Course Computer Science #4, YouTube) 	youtube.com/watch?v=1GSjbWt0c9M
 What is UTF-8 Character Encoding? (freeCodeCamp) 	freecodecamp.org
 
+
+
+
+3301f2fd76035b39b4bf4c6edf682f16d9e5e1a6
